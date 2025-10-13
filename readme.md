@@ -1,3 +1,6 @@
+> **Note:** This project is built with simple HTML and CSS.  
+> You don't need to run `npm install` or `npm start`.  
+> Just open the `index.html` file in your browser to get started!
 # 🎉 Birthday Surprise Generator 🎂
 
 ![Birthday Celebration](https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=800&q=80)
@@ -24,14 +27,12 @@ Make your loved ones feel special by customizing their name and photo, and surpr
     cd birthday
     ```
 
-2. **Install dependencies:**
-    ```bash
-    npm install
-    ```
 
-3. **Run the app:**
-    ```bash
-    npm start
+
+2. **Run the app:**
+    ```
+    run index.html 
+    deploy on any platform
     ```
 
 4. **Customize:**
